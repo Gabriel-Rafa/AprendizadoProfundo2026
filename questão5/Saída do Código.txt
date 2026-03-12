@@ -1,0 +1,224 @@
+Iniciando Pipeline Miniatura (Demo Rápida Mínima de RNN)...
+Tamanho Treino: 20000 | Validação: 5000 | Teste: 25000
+Construindo vocabulário...
+Vocabulário construído com 10000 tokens.
+
+Resumo do Modelo:
+Parâmetros treináveis: 706,689
+
+Dispositivo utilizado: cuda
+Época 1/5 | Batch 5/157 | Loss: 0.7031 | Acc: 0.4531
+Época 1/5 | Batch 10/157 | Loss: 0.6900 | Acc: 0.4688
+Época 1/5 | Batch 15/157 | Loss: 0.6748 | Acc: 0.6094
+Época 1/5 | Batch 20/157 | Loss: 0.6833 | Acc: 0.5859
+Época 1/5 | Batch 25/157 | Loss: 0.6889 | Acc: 0.4922
+Época 1/5 | Batch 30/157 | Loss: 0.6953 | Acc: 0.4922
+Época 1/5 | Batch 35/157 | Loss: 0.6908 | Acc: 0.5547
+Época 1/5 | Batch 40/157 | Loss: 0.6749 | Acc: 0.6406
+Época 1/5 | Batch 45/157 | Loss: 0.6893 | Acc: 0.5156
+Época 1/5 | Batch 50/157 | Loss: 0.6944 | Acc: 0.5234
+Época 1/5 | Batch 55/157 | Loss: 0.6463 | Acc: 0.6016
+Época 1/5 | Batch 60/157 | Loss: 0.6532 | Acc: 0.6328
+Época 1/5 | Batch 65/157 | Loss: 0.6313 | Acc: 0.6328
+Época 1/5 | Batch 70/157 | Loss: 0.6866 | Acc: 0.6172
+Época 1/5 | Batch 75/157 | Loss: 0.6598 | Acc: 0.6406
+Época 1/5 | Batch 80/157 | Loss: 0.5828 | Acc: 0.7266
+Época 1/5 | Batch 85/157 | Loss: 0.6215 | Acc: 0.6562
+Época 1/5 | Batch 90/157 | Loss: 0.6824 | Acc: 0.6094
+Época 1/5 | Batch 95/157 | Loss: 0.6061 | Acc: 0.6641
+Época 1/5 | Batch 100/157 | Loss: 0.6519 | Acc: 0.6250
+Época 1/5 | Batch 105/157 | Loss: 0.6786 | Acc: 0.6172
+Época 1/5 | Batch 110/157 | Loss: 0.6168 | Acc: 0.6016
+Época 1/5 | Batch 115/157 | Loss: 0.5983 | Acc: 0.6797
+Época 1/5 | Batch 120/157 | Loss: 0.6189 | Acc: 0.6719
+Época 1/5 | Batch 125/157 | Loss: 0.6136 | Acc: 0.7109
+Época 1/5 | Batch 130/157 | Loss: 0.5728 | Acc: 0.7188
+Época 1/5 | Batch 135/157 | Loss: 0.5721 | Acc: 0.6953
+Época 1/5 | Batch 140/157 | Loss: 0.5782 | Acc: 0.6953
+Época 1/5 | Batch 145/157 | Loss: 0.6135 | Acc: 0.7109
+Época 1/5 | Batch 150/157 | Loss: 0.6040 | Acc: 0.6875
+Época 1/5 | Batch 155/157 | Loss: 0.6122 | Acc: 0.6172
+
+--- Fim da Época 1 (Tempo: 12.2s) ---
+Treino Loss: 0.6436 | Treino Acc: 0.6207
+Val Loss: 0.5915 | Val Acc: 0.6889
+
+Época 2/5 | Batch 5/157 | Loss: 0.5401 | Acc: 0.7578
+Época 2/5 | Batch 10/157 | Loss: 0.5794 | Acc: 0.7266
+Época 2/5 | Batch 15/157 | Loss: 0.5938 | Acc: 0.6719
+Época 2/5 | Batch 20/157 | Loss: 0.4808 | Acc: 0.7656
+Época 2/5 | Batch 25/157 | Loss: 0.4803 | Acc: 0.7891
+Época 2/5 | Batch 30/157 | Loss: 0.6223 | Acc: 0.7109
+Época 2/5 | Batch 35/157 | Loss: 0.6029 | Acc: 0.6797
+Época 2/5 | Batch 40/157 | Loss: 0.4712 | Acc: 0.8281
+Época 2/5 | Batch 45/157 | Loss: 0.6056 | Acc: 0.6953
+Época 2/5 | Batch 50/157 | Loss: 0.5010 | Acc: 0.7891
+Época 2/5 | Batch 55/157 | Loss: 0.5476 | Acc: 0.7109
+Época 2/5 | Batch 60/157 | Loss: 0.4609 | Acc: 0.8281
+Época 2/5 | Batch 65/157 | Loss: 0.5282 | Acc: 0.7578
+Época 2/5 | Batch 70/157 | Loss: 0.6019 | Acc: 0.7031
+Época 2/5 | Batch 75/157 | Loss: 0.7039 | Acc: 0.6016
+Época 2/5 | Batch 80/157 | Loss: 0.6232 | Acc: 0.6406
+Época 2/5 | Batch 85/157 | Loss: 0.5406 | Acc: 0.7422
+Época 2/5 | Batch 90/157 | Loss: 0.4332 | Acc: 0.8125
+Época 2/5 | Batch 95/157 | Loss: 0.5063 | Acc: 0.7656
+Época 2/5 | Batch 100/157 | Loss: 0.4905 | Acc: 0.7734
+Época 2/5 | Batch 105/157 | Loss: 0.5510 | Acc: 0.7266
+Época 2/5 | Batch 110/157 | Loss: 0.5351 | Acc: 0.7656
+Época 2/5 | Batch 115/157 | Loss: 0.3932 | Acc: 0.8672
+Época 2/5 | Batch 120/157 | Loss: 0.4717 | Acc: 0.8203
+Época 2/5 | Batch 125/157 | Loss: 0.5366 | Acc: 0.7266
+Época 2/5 | Batch 130/157 | Loss: 0.5521 | Acc: 0.7422
+Época 2/5 | Batch 135/157 | Loss: 0.4730 | Acc: 0.7734
+Época 2/5 | Batch 140/157 | Loss: 0.5087 | Acc: 0.7734
+Época 2/5 | Batch 145/157 | Loss: 0.5381 | Acc: 0.7578
+Época 2/5 | Batch 150/157 | Loss: 0.4315 | Acc: 0.8203
+Época 2/5 | Batch 155/157 | Loss: 0.5386 | Acc: 0.7656
+
+--- Fim da Época 2 (Tempo: 23.5s) ---
+Treino Loss: 0.5390 | Treino Acc: 0.7367
+Val Loss: 0.5128 | Val Acc: 0.7570
+
+Época 3/5 | Batch 5/157 | Loss: 0.4869 | Acc: 0.7969
+Época 3/5 | Batch 10/157 | Loss: 0.4703 | Acc: 0.7969
+Época 3/5 | Batch 15/157 | Loss: 0.4264 | Acc: 0.8125
+Época 3/5 | Batch 20/157 | Loss: 0.4529 | Acc: 0.7969
+Época 3/5 | Batch 25/157 | Loss: 0.4865 | Acc: 0.7812
+Época 3/5 | Batch 30/157 | Loss: 0.4541 | Acc: 0.8203
+Época 3/5 | Batch 35/157 | Loss: 0.4099 | Acc: 0.8438
+Época 3/5 | Batch 40/157 | Loss: 0.5055 | Acc: 0.7656
+Época 3/5 | Batch 45/157 | Loss: 0.4666 | Acc: 0.7891
+Época 3/5 | Batch 50/157 | Loss: 0.4415 | Acc: 0.7891
+Época 3/5 | Batch 55/157 | Loss: 0.4240 | Acc: 0.8125
+Época 3/5 | Batch 60/157 | Loss: 0.5123 | Acc: 0.8047
+Época 3/5 | Batch 65/157 | Loss: 0.4278 | Acc: 0.8125
+Época 3/5 | Batch 70/157 | Loss: 0.4018 | Acc: 0.8281
+Época 3/5 | Batch 75/157 | Loss: 0.4148 | Acc: 0.7969
+Época 3/5 | Batch 80/157 | Loss: 0.3998 | Acc: 0.8281
+Época 3/5 | Batch 85/157 | Loss: 0.5762 | Acc: 0.7656
+Época 3/5 | Batch 90/157 | Loss: 0.5054 | Acc: 0.7891
+Época 3/5 | Batch 95/157 | Loss: 0.4532 | Acc: 0.8047
+Época 3/5 | Batch 100/157 | Loss: 0.3630 | Acc: 0.8281
+Época 3/5 | Batch 105/157 | Loss: 0.4465 | Acc: 0.8203
+Época 3/5 | Batch 110/157 | Loss: 0.4731 | Acc: 0.7812
+Época 3/5 | Batch 115/157 | Loss: 0.3972 | Acc: 0.8281
+Época 3/5 | Batch 120/157 | Loss: 0.3906 | Acc: 0.8047
+Época 3/5 | Batch 125/157 | Loss: 0.4822 | Acc: 0.7969
+Época 3/5 | Batch 130/157 | Loss: 0.3922 | Acc: 0.8438
+Época 3/5 | Batch 135/157 | Loss: 0.4753 | Acc: 0.7656
+Época 3/5 | Batch 140/157 | Loss: 0.3433 | Acc: 0.8750
+Época 3/5 | Batch 145/157 | Loss: 0.4628 | Acc: 0.7812
+Época 3/5 | Batch 150/157 | Loss: 0.3680 | Acc: 0.8438
+Época 3/5 | Batch 155/157 | Loss: 0.5011 | Acc: 0.8125
+
+--- Fim da Época 3 (Tempo: 34.8s) ---
+Treino Loss: 0.4440 | Treino Acc: 0.8055
+Val Loss: 0.4451 | Val Acc: 0.8078
+
+Época 4/5 | Batch 5/157 | Loss: 0.3464 | Acc: 0.8438
+Época 4/5 | Batch 10/157 | Loss: 0.4260 | Acc: 0.8438
+Época 4/5 | Batch 15/157 | Loss: 0.3712 | Acc: 0.8438
+Época 4/5 | Batch 20/157 | Loss: 0.4704 | Acc: 0.7891
+Época 4/5 | Batch 25/157 | Loss: 0.4690 | Acc: 0.7734
+Época 4/5 | Batch 30/157 | Loss: 0.3212 | Acc: 0.8828
+Época 4/5 | Batch 35/157 | Loss: 0.3451 | Acc: 0.8984
+Época 4/5 | Batch 40/157 | Loss: 0.4313 | Acc: 0.8203
+Época 4/5 | Batch 45/157 | Loss: 0.3932 | Acc: 0.8203
+Época 4/5 | Batch 50/157 | Loss: 0.4069 | Acc: 0.8125
+Época 4/5 | Batch 55/157 | Loss: 0.3173 | Acc: 0.8672
+Época 4/5 | Batch 60/157 | Loss: 0.3222 | Acc: 0.8594
+Época 4/5 | Batch 65/157 | Loss: 0.3034 | Acc: 0.9141
+Época 4/5 | Batch 70/157 | Loss: 0.4441 | Acc: 0.8125
+Época 4/5 | Batch 75/157 | Loss: 0.3325 | Acc: 0.8906
+Época 4/5 | Batch 80/157 | Loss: 0.3544 | Acc: 0.8594
+Época 4/5 | Batch 85/157 | Loss: 0.4104 | Acc: 0.8047
+Época 4/5 | Batch 90/157 | Loss: 0.3003 | Acc: 0.8828
+Época 4/5 | Batch 95/157 | Loss: 0.2568 | Acc: 0.9141
+Época 4/5 | Batch 100/157 | Loss: 0.3915 | Acc: 0.8125
+Época 4/5 | Batch 105/157 | Loss: 0.3734 | Acc: 0.8516
+Época 4/5 | Batch 110/157 | Loss: 0.3086 | Acc: 0.8750
+Época 4/5 | Batch 115/157 | Loss: 0.3978 | Acc: 0.8359
+Época 4/5 | Batch 120/157 | Loss: 0.3421 | Acc: 0.8750
+Época 4/5 | Batch 125/157 | Loss: 0.3838 | Acc: 0.8359
+Época 4/5 | Batch 130/157 | Loss: 0.3512 | Acc: 0.8516
+Época 4/5 | Batch 135/157 | Loss: 0.2782 | Acc: 0.8984
+Época 4/5 | Batch 140/157 | Loss: 0.4103 | Acc: 0.8203
+Época 4/5 | Batch 145/157 | Loss: 0.3226 | Acc: 0.8828
+Época 4/5 | Batch 150/157 | Loss: 0.4416 | Acc: 0.8125
+Época 4/5 | Batch 155/157 | Loss: 0.3847 | Acc: 0.8516
+
+--- Fim da Época 4 (Tempo: 45.9s) ---
+Treino Loss: 0.3769 | Treino Acc: 0.8425
+Val Loss: 0.4221 | Val Acc: 0.8168
+
+Época 5/5 | Batch 5/157 | Loss: 0.3656 | Acc: 0.8594
+Época 5/5 | Batch 10/157 | Loss: 0.4250 | Acc: 0.8281
+Época 5/5 | Batch 15/157 | Loss: 0.3944 | Acc: 0.8281
+Época 5/5 | Batch 20/157 | Loss: 0.3456 | Acc: 0.8438
+Época 5/5 | Batch 25/157 | Loss: 0.3303 | Acc: 0.8516
+Época 5/5 | Batch 30/157 | Loss: 0.3593 | Acc: 0.8359
+Época 5/5 | Batch 35/157 | Loss: 0.2341 | Acc: 0.9141
+Época 5/5 | Batch 40/157 | Loss: 0.4323 | Acc: 0.8359
+Época 5/5 | Batch 45/157 | Loss: 0.2784 | Acc: 0.9141
+Época 5/5 | Batch 50/157 | Loss: 0.3745 | Acc: 0.8281
+Época 5/5 | Batch 55/157 | Loss: 0.3337 | Acc: 0.8516
+Época 5/5 | Batch 60/157 | Loss: 0.3100 | Acc: 0.8828
+Época 5/5 | Batch 65/157 | Loss: 0.2846 | Acc: 0.8828
+Época 5/5 | Batch 70/157 | Loss: 0.3993 | Acc: 0.8516
+Época 5/5 | Batch 75/157 | Loss: 0.2878 | Acc: 0.9062
+Época 5/5 | Batch 80/157 | Loss: 0.3585 | Acc: 0.8594
+Época 5/5 | Batch 85/157 | Loss: 0.2523 | Acc: 0.9141
+Época 5/5 | Batch 90/157 | Loss: 0.4213 | Acc: 0.8516
+Época 5/5 | Batch 95/157 | Loss: 0.2799 | Acc: 0.8750
+Época 5/5 | Batch 100/157 | Loss: 0.3217 | Acc: 0.8359
+Época 5/5 | Batch 105/157 | Loss: 0.2676 | Acc: 0.9141
+Época 5/5 | Batch 110/157 | Loss: 0.3153 | Acc: 0.8438
+Época 5/5 | Batch 115/157 | Loss: 0.2920 | Acc: 0.8594
+Época 5/5 | Batch 120/157 | Loss: 0.3082 | Acc: 0.9062
+Época 5/5 | Batch 125/157 | Loss: 0.2760 | Acc: 0.8984
+Época 5/5 | Batch 130/157 | Loss: 0.3804 | Acc: 0.8359
+Época 5/5 | Batch 135/157 | Loss: 0.3157 | Acc: 0.8516
+Época 5/5 | Batch 140/157 | Loss: 0.2752 | Acc: 0.8750
+Época 5/5 | Batch 145/157 | Loss: 0.2951 | Acc: 0.8750
+Época 5/5 | Batch 150/157 | Loss: 0.3365 | Acc: 0.8438
+Época 5/5 | Batch 155/157 | Loss: 0.2740 | Acc: 0.8594
+
+--- Fim da Época 5 (Tempo: 57.4s) ---
+Treino Loss: 0.3177 | Treino Acc: 0.8713
+Val Loss: 0.3620 | Val Acc: 0.8414
+
+Gráficos de treinamento salvos em 'sentiment_learning_curves.png'
+
+--- Avaliação Final no Conjunto de Teste ---
+Acurácia no Conjunto de Teste: 83.49%
+
+--- 5 Exemplos Específicos do Conjunto de Teste (Mostrando Contexto Final) ---
+
+Exemplo 1:
+Texto Final: ...took the guitar string and chocked her one it was horrible acting and two why wouldn't you just turn around and punch the bitch then when molly is getting chased by angela if you have the neigh why not just turn around and stab her so stupid this movie sucked...
+Rótulo Real: NEGATIVE
+Predição:    NEGATIVE (Prob. Ser Positivo: 0.0040)
+--------------------------------------------------
+
+Exemplo 2:
+Texto Final: ...the rest deserve golden rasberry nominations for this crap i am very sad to see such good actors buried by this disaster all in all this is just as bad as doogal which i reviewed as well and again my head would explode if i saw anything worse than this...
+Rótulo Real: NEGATIVE
+Predição:    NEGATIVE (Prob. Ser Positivo: 0.0271)
+--------------------------------------------------
+
+Exemplo 3:
+Texto Final: ...hilarious holly hunter being born in mississippi and raised in other parts of the south i wish more people would poke a little fun at us like this they even invoke a soundtrack fitting for the rural south you are not doing anything better this weekend go see this movie...
+Rótulo Real: POSITIVE
+Predição:    POSITIVE (Prob. Ser Positivo: 0.9251)
+--------------------------------------------------
+
+Exemplo 4:
+Texto Final: ...get raveena from teja and they both go in a luna having chillar money in a bag that scene is so funny i recommend anyone who understands hindi or urdu to watch this movie this is one movie that i would recommend having a dvd and you will never regret...
+Rótulo Real: POSITIVE
+Predição:    POSITIVE (Prob. Ser Positivo: 0.9745)
+--------------------------------------------------
+
+Exemplo 5:
+Texto Final: ...got his message and completely destroyed their roles that were the only solid ground in which this story could have stood anyway it is after all a very entertaining film at times and you will probably have a good time seeing it if you accept to be manipulated by it...
+Rótulo Real: NEGATIVE
+Predição:    POSITIVE (Prob. Ser Positivo: 0.8616)
